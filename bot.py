@@ -1,3 +1,5 @@
+import os
+os.system("pip install pyrogram tgcrypto")
 from pyrogram import Client
 import config
 from help import register_help_handlers
