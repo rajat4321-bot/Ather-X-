@@ -1,5 +1,3 @@
-import os
-os.system("pip install --no-cache-dir pyrogram")
 from pyrogram import Client
 import config
 from help import register_help_handlers
